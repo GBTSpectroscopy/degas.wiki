@@ -10,3 +10,5 @@ export OTHERDATA=/lustre/cv/users/akepley/degas/ancillary_data
 ```
 
 I put them in a text file called `environ_var.sh` and `source environ_var.sh` that text file to get the variables.
+
+The analysis scripts are in degas/scripts in this repository. 
