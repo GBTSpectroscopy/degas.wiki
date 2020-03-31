@@ -9,4 +9,4 @@ export MASKDIR=/lustre/cv/users/akepley/degas/reduction/masks
 export OTHERDATA=/lustre/cv/users/akepley/degas/ancillary_data
 ```
 
-I put them in a text file called environ_var.sh and source that text file to get the variables.
+I put them in a text file called `environ_var.sh` and `source environ_var.sh` that text file to get the variables.
